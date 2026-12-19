@@ -1,8 +1,8 @@
 :root{
-/* shapez 2. Variable contract: see base.css */
---bg:#17151f;--panel:#211e2c;--panel2:#2a2638;--line:#3d3850;--fg:#ece9f4;--muted:#a29cb4;
---accent:#b48cff;--accent2:#66d9c2;--link:#c9adff;--good:#78ff66;--bad:#ff666a;
---header-bg:#110f18ee;--code-bg:#13111a;--code-inline:#312c42;--inset:#13111a;--row-hover:#2c283a;
---btn-bg:#2f2350;--btn-hover:#3e2f6b;--btn-line:#7a5cc4;--on-bg:#35285a;--focus:#b48cff;--shadow:#000a}
+/* shapez 2: press-kit brand orange #f18c15 and blue #00b1ff on the site's space violet-gray. Variable contract: see base.css */
+--bg:#1d1b24;--panel:#26242f;--panel2:#302d3b;--line:#454052;--fg:#ecf6ff;--muted:#aaa7ba;
+--accent:#f18c15;--accent2:#00b1ff;--link:#4cc6ff;--good:#6fdc6f;--bad:#ff5c5c;
+--header-bg:#18161eee;--code-bg:#18161e;--code-inline:#353241;--inset:#18161e;--row-hover:#2d2a37;
+--btn-bg:#3d2a12;--btn-hover:#533915;--btn-line:#b9690f;--on-bg:#462f12;--focus:#1cc2ff;--shadow:#000a}
 .welcome .soon{display:inline-block;margin:.2rem 0 1rem;padding:.2rem .7rem;border:1px solid var(--accent);border-radius:var(--r-pill);color:var(--accent)}
 .notfound{text-align:center}
