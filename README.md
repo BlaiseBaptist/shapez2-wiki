@@ -28,13 +28,13 @@ packages/wiki-serve/target/release/wiki-serve 8000   # serve build/site on http:
   non-loopback host or `--dev` adds the dev theme in `hosting/dev-theme.css`;
   `--prod` turns it off. The default port is in `hosting/serve.conf`.
 - Live site: <https://shapez2.tail2b35ba.ts.net>. The wiki is its own userspace
-  Tailscale node (`hosting/com.blaise.tailscaled-shapez2.plist`, state in
+  Tailscale node (`wiki-tailscaled@shapez2.service` on war, from mindustry-wiki, state in
   `~/.local/state/ts-shapez2`) whose Funnel points straight at the server on 8753
-  (`hosting/com.blaise.shapez2-wiki.serve.plist`). Log the node in with
+  (`hosting/shapez2-wiki.service`). Log the node in with
   `~/factorio-wiki/hosting/join-tailnet.sh shapez2 8753`.
-- `hosting/com.blaise.shapez2-wiki.build.plist` rebuilds the site nightly at 06:47.
+- `hosting/shapez2-wiki-build.timer` rebuilds the site nightly at 06:47.
 - Deploy: `./deploy.sh` fast-forwards to `origin/main`, runs `build.sh`, installs or restarts
-  the `com.blaise.shapez2-wiki.serve` launchd job and checks that it answers.
+  the `shapez2-wiki.service` systemd user unit on war and checks that it answers.
 
 shapez 2 is © tobspr Games; this site is not affiliated with them.
 

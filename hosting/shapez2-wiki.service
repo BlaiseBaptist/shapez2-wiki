@@ -1,0 +1,13 @@
+[Unit]
+Description=shapez 2 wiki server
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/shapez2-wiki
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/shapez2-wiki/packages/wiki-serve/target/release/wiki-serve 8753 %h/shapez2-wiki/build/site
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
